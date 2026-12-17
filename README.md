@@ -10,7 +10,7 @@
 
 <br><br>
 
-**[كل الإصدارات](https://github.com/Murtada-IQ/Survival-Fountain-of-Youth-PS5-Arabic/releases)** · **[شرح التثبيت](docs/INSTALL_AR.md)** · **[أرسل ملاحظتك](https://github.com/Murtada-IQ/Survival-Fountain-of-Youth-PS5-Arabic/issues/new/choose)**
+**[كل الإصدارات](https://github.com/Murtada-IQ/Survival-Fountain-of-Youth-PS5-Arabic/releases)** · **[شرح التثبيت](#التثبيت)** · **[أرسل ملاحظتك](https://github.com/Murtada-IQ/Survival-Fountain-of-Youth-PS5-Arabic/issues/new)**
 
 </div>
 
@@ -41,7 +41,7 @@
 | إصدار الحزمة الأساسية | **01.007.000** |
 | لغة عرض التعريب | **العربية** |
 
-أوضحت هوية الحزمة واسم ملف الأساس وحجمه في **[شرح التثبيت](docs/INSTALL_AR.md#الحزمة-التي-اعتمدتها)**. يلزم تطابق حزمة الأساس؛ معرّف اللعبة وحده لا يكفي لحزمة أُعيد بناؤها بصورة مختلفة.
+يلزم تطابق حزمة الأساس التي اعتمدتها. وضّحت بياناتها الكاملة في التفاصيل أسفل خطوات التثبيت.
 
 ## التثبيت
 
@@ -53,7 +53,28 @@
 
 أرفق تحديث التعريب ضمن **Assets** في صفحة الإصدار. اختر الملف الذي ينتهي بـ **.pkg**؛ ملفات **Source code** التي ينشئها GitHub تخص صفحة المشروع وصوره وتعليماته.
 
-**[الشرح المفصّل واختيار اللغة](docs/INSTALL_AR.md)**
+<details>
+<summary><b>تفاصيل الحزمة وحل مشكلات التثبيت واللغة</b></summary>
+
+### الحزمة التي اعتمدتها
+
+| العنصر | القيمة |
+| :--- | :--- |
+| معرّف المحتوى | `EP4917-PPSA20142_00-0729698374507428` |
+| اسم ملف الأساس | `EP4917-PPSA20142_00-0729698374507428.pkg` |
+| حجم ملف الأساس | `11,729,660,817` بايت |
+
+اسم الملف قابل للتغيير؛ تحقّق من هوية الحزمة وإصدارها وحجمها.
+
+### اختيار العربية
+
+إذا كانت قائمة اللغة ما زالت تعرض الأسماء الأصلية، فخانة **Korean / 한국어** هي الخانة التي استخدمتها للعربية. بعد تثبيت التحديث أغلق اللعبة بالكامل وشغّلها مجدداً، ثم اختر **العربية**.
+
+### إذا رُفض التثبيت
+
+تحقّق من مطابقة الحزمة الأساسية **PPSA20142 — 01.007.000**. إذا بقي الخطأ، أرسل لي **رمز الخطأ كما ظهر** واسم ملف التحديث وإصدار اللعبة واسم برنامج التثبيت عبر **[صفحة البلاغات](https://github.com/Murtada-IQ/Survival-Fountain-of-Youth-PS5-Arabic/issues/new)**.
+
+</details>
 
 <p align="center"><img src="images/divider.svg" alt="" width="100%"></p>
 
@@ -75,7 +96,7 @@
 
 إذا صادفت نصاً يحتاج تصحيحاً أو مشكلة في التثبيت، أرسل لي صورة واسم ملف التحديث وإصدار حزمة اللعبة وخطوات ظهور المشكلة. أستقبل ملاحظاتكم عبر قسم **Issues** لتحسين التعريب.
 
-<p align="center"><a href="https://github.com/Murtada-IQ/Survival-Fountain-of-Youth-PS5-Arabic/issues/new/choose"><img src="images/report.svg" alt="أرسل لي ملاحظتك عبر GitHub Issues" width="300"></a></p>
+<p align="center"><a href="https://github.com/Murtada-IQ/Survival-Fountain-of-Youth-PS5-Arabic/issues/new"><img src="images/report.svg" alt="أرسل لي ملاحظتك عبر GitHub Issues" width="300"></a></p>
 
 <p align="center"><img src="images/divider.svg" alt="" width="100%"></p>
 
@@ -87,8 +108,18 @@
 
 **[github.com/Murtada-IQ](https://github.com/Murtada-IQ)**
 
-<sub>أقدّم هذا التعريب باجتهاد شخصي غير رسمي. حقوق اللعبة والعلامات التجارية والمواد الأصلية محفوظة لأصحابها.<br>أوضحت اعتمادات الأدوات والمراجع في <a href="NOTICE.md">NOTICE.md</a>.</sub>
+<sub>أقدّم هذا التعريب باجتهاد شخصي غير رسمي. حقوق اللعبة والعلامات التجارية والمواد الأصلية محفوظة لأصحابها.<br>حقوق الأدوات والمكوّنات الأصلية محفوظة لأصحابها.</sub>
 
 </div>
+
+<details>
+<summary><b>الأدوات والمراجع التي اعتمدتها</b></summary>
+
+- استخدمت [PSVIETHOA FPKG Builder](https://github.com/thanhsondev/PSVIETHOA-FPKG-Builder) لتجهيز حزمة التحديث.
+- رجعت إلى [AssetStudio](https://github.com/Perfare/AssetStudio) لفهم بنية موارد Unity.
+
+أحتفظ بملفات الاستخراج والعمل خارج صفحة النشر؛ أوزّع هنا تحديث التعريب القابل للتثبيت بصيغة **PKG** في قسم **Releases**، والصور المعروضة للمعاينة.
+
+</details>
 
 </div>
