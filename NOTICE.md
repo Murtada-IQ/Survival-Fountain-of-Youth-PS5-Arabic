@@ -1,19 +1,18 @@
 <div dir="rtl">
 
-# الاعتمادات
+# اعتمادات تعريبي
 
-**تعريب مرتضى الشمري — Murtada-IQ**  
-https://github.com/Murtada-IQ
+أنا **مرتضى الشمري — Murtada-IQ**، وأقدّم هذا التعريب المجتمعي غير الرسمي للعبة **Survival: Fountain of Youth** على PS5.
 
-مشروع تعريب مجتمعي غير رسمي للعبة **Survival: Fountain of Youth** على PS5. حقوق اللعبة وأسمائها وعلاماتها وصورها ومواردها الأصلية محفوظة لأصحابها.
+عرّبت النصوص وهيّأت موارد الخطوط، وصمّمت الأيقونة والخلفيات العربية وجهّزت حزمة التحديث. أعرض هنا صوراً من عملي، وأنشر تحديث التعريب عبر **[Releases](https://github.com/Murtada-IQ/Survival-Fountain-of-Youth-PS5-Arabic/releases)**.
 
-الأيقونة والخلفيات المعروضة هنا هي معاينات التصاميم العربية المستخدمة في المشروع. يحتوي المستودع على صفحة التعريب وصوره وتعليماته؛ يُوزّع تحديث التعريب عبر **Releases**.
+## الأدوات والمراجع التي اعتمدتها
 
-## أدوات استُخدمت في تجهيز الحزمة
+- استخدمت [PSVIETHOA FPKG Builder](https://github.com/thanhsondev/PSVIETHOA-FPKG-Builder) لتجهيز حزمة التحديث.
+- رجعت إلى [AssetStudio](https://github.com/Perfare/AssetStudio) لفهم بنية موارد Unity.
 
-- [PSVIETHOA FPKG Builder](https://github.com/thanhsondev/PSVIETHOA-FPKG-Builder) لبناء حزمة التحديث.
-- [AssetStudio](https://github.com/Perfare/AssetStudio) كمرجع لبنية موارد Unity.
+حقوق اللعبة وأسمائها وعلاماتها وصورها ومواردها الأصلية محفوظة لأصحابها، وتظل تراخيص الأدوات والمكوّنات الأصلية سارية ضمن نطاقها.
 
-تظل تراخيص الأدوات والمكوّنات الأصلية وحقوق أصحابها سارية كلٌّ ضمن نطاقه.
+**[تابعوا تعريباتي — Murtada-IQ](https://github.com/Murtada-IQ)**
 
 </div>
