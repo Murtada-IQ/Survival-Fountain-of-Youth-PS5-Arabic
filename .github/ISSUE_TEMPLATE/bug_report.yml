@@ -1,0 +1,30 @@
+name: ملاحظة على التعريب
+description: الإبلاغ عن نص يحتاج تصحيحاً أو مشكلة تثبيت أو عرض.
+title: "[ملاحظة] "
+body:
+  - type: input
+    id: translation_version
+    attributes:
+      label: إصدار التعريب أو اسم ملف PKG
+      placeholder: اسم ملف التحديث المستخدم
+    validations:
+      required: true
+  - type: input
+    id: base_package
+    attributes:
+      label: إصدار الحزمة الأساسية ومعرّف اللعبة
+      placeholder: PPSA20142 — 01.007.000
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: وصف الملاحظة وخطوات ظهورها
+      description: اذكر موضع النص أو رمز خطأ التثبيت كما ظهر، واسم برنامج التثبيت عند الحاجة.
+    validations:
+      required: true
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: صورة أو فيديو
+      description: أرفق صورة للنص أو رسالة الخطأ إن أمكن.

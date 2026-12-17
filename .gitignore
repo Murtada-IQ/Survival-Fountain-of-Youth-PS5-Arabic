@@ -1,0 +1,37 @@
+# Release assets are uploaded to GitHub Releases.
+*.pkg
+*.zip
+*.7z
+*.rar
+
+# Game dumps, binary resources, SDKs and private build files.
+*.assets
+*.resS
+*.resource
+*.bin
+*.prx
+*.elf
+*.exe
+*.dll
+*.ttf
+*.otf
+keystone
+param.json
+Media/
+sce_sys/
+sce_module/
+Patch/
+PatchReady/
+Build/
+BuiltPackages/
+sony-sdk/
+fpkg-cli/
+
+# Local and credential files.
+.env
+.env.*
+*.pem
+*.key
+*.log
+Thumbs.db
+.DS_Store
